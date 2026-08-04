@@ -1,0 +1,442 @@
+/*RESET*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+/*IMPOSTAZIONI GENERALI*/
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position:sticky;
+    top:0;
+    z-index:10000;
+    padding: 25px 5%;
+    background-color: rgba(33, 74, 58,0.5); 
+}
+body{
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(33, 74, 58 );
+}
+.title{
+    font-size: 50px;
+    text-align: center;
+    color: rgb(33, 74, 58 );
+    margin-bottom: 15px;
+}
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+.menu-toggle{
+    display:none;
+}
+.hamburger{
+    display:none;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/*BARRA DI NAVIGAZIONE*/
+
+.logo{
+    height: 30px;
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+.logo:hover{
+    transform: scale(1.06);
+}
+.menu{
+    list-style: none;
+}
+.menu li{
+    display: inline-block;
+    padding: 0 15px;
+}
+.menu li a{
+    color:#fff; 
+    font-size: 18px;
+    margin-right: 10px;  
+}
+.menu a:hover{
+    color:#fff;
+    text-shadow:0px 0px 30px rgba(33, 74, 58);
+}
+
+/*CONTENITORE DELLE INTESTAZIONI DELLA SEZIONE*/
+
+/* SEZIONE HERO*/
+    /*BOX ESTERNO*/
+.hero-section{
+    /*justify-content: center;
+    align-items: center;*/
+    width: 100%;
+    max-width: 1200px;
+}
+.hero{
+    display: flex;
+    position:relative;
+    border-radius: 25px;
+    overflow:hidden;
+}
+.hero img{
+    border-radius: 25px;
+    height: auto;
+    width: 100%;
+    display:block;
+}
+    /*BOX INTERNO*/
+.hero-box{
+    width: min(450px,90%);
+    height: 260px;
+    padding: 25px;
+    background-color: rgba(33, 74, 58,0.8);
+    border-radius: 25px;
+    position:absolute;
+    bottom: 50px;
+    left: 100px;
+    z-index: 2;
+}
+.hero-box-title {
+    font-size: 30px;
+    text-transform: uppercase;  
+    color:#fff; 
+    margin-bottom: 10px;
+}
+.hero-box-paragraph{
+    font-size: 18px;
+    color:#fff;
+    line-height:1.3;
+}
+
+/*SEZIONE CHI SIAMO*/
+
+.chisiamo-image{
+     flex:1;
+     width: 100%;
+}
+.chisiamo-image img{
+    width:100%;
+    height: auto;
+    display:block;
+    border-radius: 25px;
+}
+.chisiamo-text{
+    flex:3;
+}
+.chisiamo-container{
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 30px;
+    border-radius: 25px;
+    background: linear-gradient(to left, rgba(33, 74, 58, 0.4), rgba(33, 74, 58, 0.8));
+}
+.chisiamo-paragraph{
+    font-size: 18px;
+    color: #fff;
+    line-height:1.3;
+}
+
+/*SEZIONE HIGHLIGHTS*/
+
+.highlights-container{
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    justify-content: flex-start;
+    flex-direction: row;
+}
+.highlights-box{
+    padding:20px;
+    border-radius: 25px;
+    background: linear-gradient(to left, rgba(33, 74, 58, 0.4), rgba(33, 74, 58, 0.8));
+    justify-content: center;
+    text-align: center;
+}
+.highlights-box-title{
+    color:#fff;
+    font-size: 20px;
+}
+.highlights-box-number{
+    color:#fff;
+    font-size: 50px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.highlights-box-specs{
+    color:#fff;
+    font-size: 18px;
+}
+
+
+/*SEZIONE I NOSTRI VALORI*/
+
+.valori-container{
+    display:flex;
+    padding:25px;
+    border-radius: 25px;
+    gap:2rem;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items:flex-start 
+}
+.valori-box{
+    padding:30px;
+    border-radius: 25px;
+    background: linear-gradient(to left, rgba(33, 74, 58, 0.4), rgba(33, 74, 58, 0.8));
+}
+.valori-title-ambient{
+    color: rgb(74,220,128);
+    margin: 20px;
+}
+.valori-title-social{
+    color: rgb(250,145,50);
+    margin:20px;
+}
+.valori-title-governance{
+    color:rgb(55,190,250);
+    margin:20px;
+}
+.valori-list li{
+    margin-bottom: 10px;
+}
+.valori-list{
+    color:#fff;
+}
+.valori-image{
+    width:100%;
+    max-width: 300px;
+    height:auto;
+    border-radius: 25px;
+    display:block;
+    margin-bottom: 20px;
+}
+
+/*2030*/
+
+.obiettivo2030-container{
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    justify-content: flex-start;
+    flex-direction: column;
+    background: linear-gradient(to left, rgba(33, 74, 58, 0.4), rgba(33, 74, 58, 0.8));
+    border-radius: 25px;
+    padding:40px;
+}
+.progress-box{
+    width: 100%;
+}
+.progress-text{
+    margin:15px;
+    letter-spacing: .5px;
+    color:#fff;
+}
+.progress-bar{
+    position:relative;
+    width:100%;
+    height: 30px;
+    border-radius: 25px;
+    background-color:rgb(33,74,58);
+    overflow:hidden;
+}
+.progress-bar span{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 0%;
+    height: 100%;
+    color:rgb(33, 74, 58 );
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: center;
+    border-radius: 25px;
+    background-color:#fff;
+}
+.progress-bar span::after{
+    content:attr(data-value)'%';
+}
+
+/*SEZIONE DOWNLOAD*/
+
+.download-container{
+    padding: 30px;
+    border-radius: 25px;
+    background-color: #fff;
+    border: 5px solid rgb(33, 74, 58 );
+}
+.download-title{
+    color: rgb(33, 74, 58 );
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.btn-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:25px;
+}
+.btn-download{
+    display:inline-flex;
+    padding:25px;
+    background: linear-gradient(to left, rgba(33, 74, 58, 0.4),
+     rgba(33, 74, 58, 0.8));
+    border-radius: 25px;
+    color:#fff;
+    font-weight: 700;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    border:3px solid rgb(33, 74, 58 )
+}
+.btn-download:hover{
+    color:rgb(33, 74, 58 );
+    background: #fff;
+}
+
+/*FOOTER*/
+
+.footer{
+    display:flex;
+    width: 100%;
+    height:auto;
+    background-color: rgba(33, 74, 58,0.7); 
+    justify-content: space-between;
+    align-items: center;
+    padding:2rem 2rem;
+    gap:1.5rem;
+    margin-top:2rem;
+}
+.footer-text{
+    font-size: 16px;
+    color:#fff;
+}
+.social{
+    width: 35px;
+    transition: transform 0.3s ease;
+}
+.social:hover{
+    transform: scale(1.4);
+}
+.social-container{
+    display:flex;
+    align-items: center;
+    gap:15px;
+}
+
+
+/*MEDIA QUERIES*/
+
+    /*TABLET*/
+
+@media (max-width:768px){
+
+    /*NAVBAR*/
+    .hamburger{
+        display:block;
+        color:#fff;
+        cursor:pointer;
+        user-select: none;
+    }
+    .menu-toggle{
+        display:none;
+    }
+    .menu{
+        display:none;
+        flex-direction: column;
+        position:absolute;
+        text-align:center;
+        top:80px;
+        left:0;
+        width: 100%;
+        background-color: rgba(33, 74, 58,0.5 );
+        padding:20px;
+    }
+    .menu li{
+        display: block;
+        padding:10px;
+    }
+    .menu li a{
+        font-size:20px;
+    }
+    .menu-toggle:checked ~ .menu{
+        display: flex;
+    }
+    /*SEZIONE HERO*/
+    .hero{
+        flex-direction:column;
+        gap:15px;
+    }
+    .hero img{
+        width: 100%;
+        height:auto;
+    }
+    .hero-box{
+        position: static;
+        width: 100%;
+        height: auto;
+        margin-top: 0;
+    }
+    /*SEZIONE CHI SIAMO*/
+    .chisiamo-container{
+        flex-direction:column;
+        align-items: center;
+        padding:20px;
+        gap: 1rem;
+    }
+    .chisiamo-image{
+        width: 100%;
+        flex:none;
+    }
+        .chisiamo-paragraph{
+        width: 100%;
+        flex:none;
+        font-size:16px;
+        text-align:left;
+    }
+    /*SEZIONE I NOSTRI VALORI*/
+    .valori-container{
+        flex-direction:column;
+        align-items: center;
+    }
+    .valori-box{
+        width: 100%;
+    }
+    /*SEZIONE HIGHLIGHTS*/
+    .highlights-container{
+        flex-direction:column;
+        justify-content: center;
+    }
+    .highlights-box{
+        width:100%;
+    }
+    /*FOOTER*/
+    .footer{
+        flex-direction:column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap:1rem;
+    }
+
+}
